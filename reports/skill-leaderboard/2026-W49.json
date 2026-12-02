@@ -1,0 +1,89 @@
+{
+  "board": "skill-leaderboard",
+  "source": "https://www.skillleaderboard.com/",
+  "week": "2026-W49",
+  "collected_at": "2026-12-03T01:59:59+09:00",
+  "snapshot_date": "2026-12-01",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "elementalsouls/claude-bughunter",
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "Hunt vulnerabilities and document security assessment findings. Built by security researcher Sachin Sharma, drawing on disclosed bug reports. The collection pairs hunting patterns with validation, reporting, and evidence hygiene for authorized assessments.",
+      "metric_value": 10297
+    },
+    {
+      "rank": 2,
+      "id": "obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "Plan engineering work and coordinate parallel agents. An opinionated development workflow that asks for a design before writing code, then moves through planning, test-driven implementation, and review. The process is the point.",
+      "metric_value": 5752
+    },
+    {
+      "rank": 3,
+      "id": "cathrynlavery/diagram-design",
+      "name": "cathrynlavery/diagram-design",
+      "url": "https://github.com/cathrynlavery/diagram-design",
+      "description": "Draw branded diagrams in HTML and SVG. Cathryn Lavery’s diagram approach produces a file you can open directly in a browser. It can learn your site’s palette and fonts so diagrams belong to the same brand.",
+      "metric_value": 5316
+    },
+    {
+      "rank": 4,
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Design codebases and review implementations. Matt Pocock’s everyday engineering skills. Small pieces you can adapt and combine, rather than a development process you have to adopt wholesale.",
+      "metric_value": 4976
+    },
+    {
+      "rank": 5,
+      "id": "dietrichgebert/ponytail",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Audit repository quality and track technical debt. Ponytail borrows the persona of a terse senior engineer. Its central rule is to reuse what exists and write only what is needed, without cutting safeguards.",
+      "metric_value": 4811
+    },
+    {
+      "rank": 6,
+      "id": "mvanhorn/last30days-skill",
+      "name": "mvanhorn/last30days-skill",
+      "url": "https://github.com/mvanhorn/last30days-skill",
+      "description": "Research recent trends across social and web sources. Built to catch up on what people are discussing now. It brings recent conversations from separate platforms into one brief, using engagement signals to help sort the material.",
+      "metric_value": 4809
+    },
+    {
+      "rank": 7,
+      "id": "mjmirza/app-store-compliance",
+      "name": "mjmirza/app-store-compliance",
+      "url": "https://github.com/mjmirza/app-store-compliance",
+      "description": "Audit mobile apps for store submission compliance. A pre-submission playbook that pairs human checklists with an automated app scan. Developers can investigate findings before submitting, while an appeal playbook helps organize the response if an app is rejected.",
+      "metric_value": 4601
+    },
+    {
+      "rank": 8,
+      "id": "heygen-com/hyperframes",
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Compose and render branded motion graphics videos. The repository enables the production of complex video content through capabilities such as converting Figma designs and changelogs into motion graphics, reverse-engineering existing videos into editable projects, and applying consistent camera movement laws across multi-scene compositions.",
+      "metric_value": 4498
+    },
+    {
+      "rank": 9,
+      "id": "nexu-io/opengame",
+      "name": "nexu-io/opengame",
+      "url": "https://github.com/nexu-io/opengame",
+      "description": "Build, remix, and playtest browser games. Create HTML5 games, remix existing templates, and check gameplay with simulations and browser playtests.",
+      "metric_value": 4394
+    },
+    {
+      "rank": 10,
+      "id": "pbakaus/impeccable",
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "Audit UX and refine frontend design. A design vocabulary for directing your coding agent: make a component bolder, quieter, or more polished. Especially useful for improving an interface you already have.",
+      "metric_value": 4039
+    }
+  ]
+}

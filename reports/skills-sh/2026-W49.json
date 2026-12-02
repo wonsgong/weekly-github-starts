@@ -1,0 +1,88 @@
+{
+  "board": "skills-sh",
+  "source": "https://www.skills.sh/trending",
+  "week": "2026-W49",
+  "collected_at": "2026-12-03T02:00:00+09:00",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "uxpilot-ai/frontend-design-skill/ui-design",
+      "name": "ui-design",
+      "url": "https://www.skills.sh/uxpilot-ai/frontend-design-skill/ui-design",
+      "description": "uxpilot-ai/frontend-design-skill",
+      "metric_value": 42997
+    },
+    {
+      "rank": 2,
+      "id": "beltsh/superpowers/ai-video-generation",
+      "name": "ai-video-generation",
+      "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+      "description": "beltsh/superpowers",
+      "metric_value": 29511
+    },
+    {
+      "rank": 3,
+      "id": "beltsh/superpowers/ai-image-generation",
+      "name": "ai-image-generation",
+      "url": "https://www.skills.sh/beltsh/superpowers/ai-image-generation",
+      "description": "beltsh/superpowers",
+      "metric_value": 29497
+    },
+    {
+      "rank": 4,
+      "id": "beltsh/superpowers/ai-avatar-video",
+      "name": "ai-avatar-video",
+      "url": "https://www.skills.sh/beltsh/superpowers/ai-avatar-video",
+      "description": "beltsh/superpowers",
+      "metric_value": 29495
+    },
+    {
+      "rank": 5,
+      "id": "beltsh/superpowers/twitter-automation",
+      "name": "twitter-automation",
+      "url": "https://www.skills.sh/beltsh/superpowers/twitter-automation",
+      "description": "beltsh/superpowers",
+      "metric_value": 29494
+    },
+    {
+      "rank": 6,
+      "id": "designed-by-ai/skills/design-mobile-apps",
+      "name": "design-mobile-apps",
+      "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "description": "designed-by-ai/skills",
+      "metric_value": 23086
+    },
+    {
+      "rank": 7,
+      "id": "vercel-labs/agent-browser/agent-browser",
+      "name": "agent-browser",
+      "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "description": "vercel-labs/agent-browser",
+      "metric_value": 20915
+    },
+    {
+      "rank": 8,
+      "id": "vercel-labs/skills/find-skills",
+      "name": "find-skills",
+      "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "description": "vercel-labs/skills",
+      "metric_value": 17867
+    },
+    {
+      "rank": 9,
+      "id": "gencraft-labs/skills/image-to-video",
+      "name": "image-to-video",
+      "url": "https://www.skills.sh/gencraft-labs/skills/image-to-video",
+      "description": "gencraft-labs/skills",
+      "metric_value": 15557
+    },
+    {
+      "rank": 10,
+      "id": "gencraft-labs/skills/ai-image-generation",
+      "name": "ai-image-generation",
+      "url": "https://www.skills.sh/gencraft-labs/skills/ai-image-generation",
+      "description": "gencraft-labs/skills",
+      "metric_value": 15424
+    }
+  ]
+}
