@@ -1,0 +1,88 @@
+{
+  "board": "huggingface-models",
+  "week": "2026-W50",
+  "collected_at": "2026-12-09T15:05:05+09:00",
+  "source": "https://huggingface.co/models?sort=trending",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "Qwen/Qwen4-35B-A3B",
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "image-text-to-text",
+      "metric_value": 5973
+    },
+    {
+      "rank": 2,
+      "id": "unsloth/Qwen4-35B-A3B-GGUF",
+      "name": "unsloth/Qwen4-35B-A3B-GGUF",
+      "url": "https://huggingface.co/unsloth/Qwen4-35B-A3B-GGUF",
+      "description": "image-text-to-text",
+      "metric_value": 2330
+    },
+    {
+      "rank": 3,
+      "id": "Amazon-FMR/Ergo",
+      "name": "Amazon-FMR/Ergo",
+      "url": "https://huggingface.co/Amazon-FMR/Ergo",
+      "description": "text-generation",
+      "metric_value": 1308
+    },
+    {
+      "rank": 4,
+      "id": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "name": "AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "url": "https://huggingface.co/AtomicChat/Qwen4-35B-A3B-Uncensored-GGUF",
+      "description": "image-text-to-text",
+      "metric_value": 842.0999999999999
+    },
+    {
+      "rank": 5,
+      "id": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "name": "ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "url": "https://huggingface.co/ISTA-DASLab/Qwen4-35B-A3B-GSQ-RCO-GGUF",
+      "description": "image-text-to-text",
+      "metric_value": 824
+    },
+    {
+      "rank": 6,
+      "id": "baidu/Unlimited-SVG",
+      "name": "baidu/Unlimited-SVG",
+      "url": "https://huggingface.co/baidu/Unlimited-SVG",
+      "description": "image-text-to-text",
+      "metric_value": 558
+    },
+    {
+      "rank": 7,
+      "id": "CohereLabs/cohere-transcribe-2.0",
+      "name": "CohereLabs/cohere-transcribe-2.0",
+      "url": "https://huggingface.co/CohereLabs/cohere-transcribe-2.0",
+      "description": "automatic-speech-recognition",
+      "metric_value": 418
+    },
+    {
+      "rank": 8,
+      "id": "thinkingmachines/Inkling-2-Mini",
+      "name": "thinkingmachines/Inkling-2-Mini",
+      "url": "https://huggingface.co/thinkingmachines/Inkling-2-Mini",
+      "description": "image-text-to-text",
+      "metric_value": 405
+    },
+    {
+      "rank": 9,
+      "id": "openbmb/MiniCPM5-15B-A2.5B",
+      "name": "openbmb/MiniCPM5-15B-A2.5B",
+      "url": "https://huggingface.co/openbmb/MiniCPM5-15B-A2.5B",
+      "description": "text-generation",
+      "metric_value": 272.5
+    },
+    {
+      "rank": 10,
+      "id": "google/medgemma-2-E4B-it",
+      "name": "google/medgemma-2-E4B-it",
+      "url": "https://huggingface.co/google/medgemma-2-E4B-it",
+      "description": "any-to-any",
+      "metric_value": 268
+    }
+  ]
+}

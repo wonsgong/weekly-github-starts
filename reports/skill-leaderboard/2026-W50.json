@@ -1,0 +1,89 @@
+{
+  "board": "skill-leaderboard",
+  "source": "https://www.skillleaderboard.com/",
+  "week": "2026-W50",
+  "collected_at": "2026-12-09T15:05:04+09:00",
+  "snapshot_date": "2026-12-08",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "conardli/garden-skills",
+      "name": "ConardLi/garden-skills",
+      "url": "https://github.com/ConardLi/garden-skills",
+      "description": "Create motion graphics and search local reference files. Create motion graphics and search local reference files.",
+      "metric_value": 15442
+    },
+    {
+      "rank": 2,
+      "id": "op7418/guizang-ppt-skill",
+      "name": "op7418/guizang-ppt-skill",
+      "url": "https://github.com/op7418/guizang-ppt-skill",
+      "description": "Build editable, browser-based slide decks. Build editable, browser-based slide decks.",
+      "metric_value": 14755
+    },
+    {
+      "rank": 3,
+      "id": "rindig/icm-architect",
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Organize agent workflows through structured folders and files. Uses folder structure as the agent’s architecture: numbered steps control sequence, nested folders control context, and Markdown records state. It can design a new workspace or propose a checked migration of an existing one.",
+      "metric_value": 7189
+    },
+    {
+      "rank": 4,
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Design codebases and review implementations. Matt Pocock’s everyday engineering skills. Small pieces you can adapt and combine, rather than a development process you have to adopt wholesale.",
+      "metric_value": 5708
+    },
+    {
+      "rank": 5,
+      "id": "elementalsouls/claude-bughunter",
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "Hunt vulnerabilities and document security assessment findings. Built by security researcher Sachin Sharma, drawing on disclosed bug reports. The collection pairs hunting patterns with validation, reporting, and evidence hygiene for authorized assessments.",
+      "metric_value": 5620
+    },
+    {
+      "rank": 6,
+      "id": "janestreet/agent_skills",
+      "name": "janestreet/agent_skills",
+      "url": "https://github.com/janestreet/agent_skills",
+      "description": "Teach concepts through Socratic questions and spaced review. Jane Street’s collection includes a deliberately strict Socratic tutor. It checks your starting point, asks one question at a time, and revisits material instead of simply explaining it once.",
+      "metric_value": 4555
+    },
+    {
+      "rank": 7,
+      "id": "nutlope/hallmark",
+      "name": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "Enforce design tokens and accessibility standards. Made by Together AI, Hallmark combines visual themes with browser-based checks. It distinguishes non-negotiable usability failures from stylistic defaults that a deliberate design can override.",
+      "metric_value": 4475
+    },
+    {
+      "rank": 8,
+      "id": "alchaincyf/darwin-skill",
+      "name": "alchaincyf/darwin-skill",
+      "url": "https://github.com/alchaincyf/darwin-skill",
+      "description": "Refine skill instructions against test cases. Refine skill instructions against test cases.",
+      "metric_value": 4425
+    },
+    {
+      "rank": 9,
+      "id": "dietrichgebert/ponytail",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Audit repository quality and track technical debt. Ponytail borrows the persona of a terse senior engineer. Its central rule is to reuse what exists and write only what is needed, without cutting safeguards.",
+      "metric_value": 4353
+    },
+    {
+      "rank": 10,
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "Design interfaces and generate tailored design systems. Starts with the project brief and proposes a coordinated design system, rather than styling each screen separately. The recommendations connect layout, color, typography, and interaction choices.",
+      "metric_value": 4241
+    }
+  ]
+}

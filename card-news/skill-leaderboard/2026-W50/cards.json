@@ -1,0 +1,131 @@
+{
+  "board": "skill-leaderboard",
+  "source": "https://www.skillleaderboard.com/",
+  "week": "2026-W50",
+  "collected_at": "2026-12-09T15:05:04+09:00",
+  "snapshot_date": "2026-12-08",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "conardli/garden-skills",
+      "name": "ConardLi/garden-skills",
+      "url": "https://github.com/ConardLi/garden-skills",
+      "description": "Create motion graphics and search local reference files. Create motion graphics and search local reference files.",
+      "metric_value": 15442,
+      "headline": "모션 그래픽 제작과 로컬 참조 검색 도구",
+      "summary": "로컬 참조 파일을 검색하고 모션 그래픽 콘텐츠를 생성하도록 돕습니다.",
+      "use_case": "로컬 자료를 바탕으로 그래픽 작업을 진행해야 하는 디자이너가 활용하기 좋습니다.",
+      "readme_url": "https://github.com/ConardLi/garden-skills"
+    },
+    {
+      "rank": 2,
+      "id": "op7418/guizang-ppt-skill",
+      "name": "op7418/guizang-ppt-skill",
+      "url": "https://github.com/op7418/guizang-ppt-skill",
+      "description": "Build editable, browser-based slide decks. Build editable, browser-based slide decks.",
+      "metric_value": 14755,
+      "headline": "브라우저 기반 편집형 슬라이드 제작기",
+      "summary": "웹 브라우저 환경에서 직접 수정할 수 있는 슬라이드 발표 자료를 제작합니다.",
+      "use_case": "별도의 설치 프로그램 없이 웹에서 즉시 발표 자료를 편집하려는 사용자가 씁니다.",
+      "readme_url": "https://github.com/op7418/guizang-ppt-skill"
+    },
+    {
+      "rank": 3,
+      "id": "rindig/icm-architect",
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Organize agent workflows through structured folders and files. Uses folder structure as the agent’s architecture: numbered steps control sequence, nested folders control context, and Markdown records state. It can design a new workspace or propose a checked migration of an existing one.",
+      "metric_value": 7189,
+      "headline": "폴더 구조 기반 에이전트 워크플로 설계 도구",
+      "summary": "번호가 매겨진 단계와 마크다운 기록으로 폴더 구조를 활용해 워크플로를 관리합니다.",
+      "use_case": "에이전트 작업 공간의 실행 순서와 상태를 체계적으로 정리하고 마이그레이션할 때 씁니다.",
+      "readme_url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "rank": 4,
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Design codebases and review implementations. Matt Pocock’s everyday engineering skills. Small pieces you can adapt and combine, rather than a development process you have to adopt wholesale.",
+      "metric_value": 5708,
+      "headline": "코드베이스 설계 및 구현 검토 기술 모음",
+      "summary": "개별적으로 조합하여 적용할 수 있는 엔지니어링 실무 기법을 제공하여 코드베이스 설계와 구현 검토를 돕습니다.",
+      "use_case": "개발 프로세스 전체를 바꾸지 않고 필요한 소프트웨어 설계 단위만 골라 적용하고 싶을 때 유용합니다.",
+      "readme_url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 5,
+      "id": "elementalsouls/claude-bughunter",
+      "name": "elementalsouls/Claude-BugHunter",
+      "url": "https://github.com/elementalsouls/Claude-BugHunter",
+      "description": "Hunt vulnerabilities and document security assessment findings. Built by security researcher Sachin Sharma, drawing on disclosed bug reports. The collection pairs hunting patterns with validation, reporting, and evidence hygiene for authorized assessments.",
+      "metric_value": 5620,
+      "headline": "취약점 탐색 및 보안 평가 문서화 도구",
+      "summary": "공개된 버그 보고서를 기반으로 탐색 패턴과 검증 절차를 결합하여 인가된 보안 평가와 보고서 작성을 돕습니다.",
+      "use_case": "보안 담당자가 승인된 시스템 평가 과정에서 취약점을 체계적으로 발굴하고 증거를 기록할 때 적합합니다.",
+      "readme_url": "https://github.com/elementalsouls/Claude-BugHunter"
+    },
+    {
+      "rank": 6,
+      "id": "janestreet/agent_skills",
+      "name": "janestreet/agent_skills",
+      "url": "https://github.com/janestreet/agent_skills",
+      "description": "Teach concepts through Socratic questions and spaced review. Jane Street’s collection includes a deliberately strict Socratic tutor. It checks your starting point, asks one question at a time, and revisits material instead of simply explaining it once.",
+      "metric_value": 4555,
+      "headline": "소크라테스식 문답과 반복 학습 튜터",
+      "summary": "시작 수준을 점검하고 한 번에 질문을 하나씩 던지며 개념을 복습하도록 가르칩니다.",
+      "use_case": "일방적인 설명 대신 질문에 답하며 단계적으로 개념을 이해하고 복습하려는 학습자가 씁니다.",
+      "readme_url": "https://github.com/janestreet/agent_skills"
+    },
+    {
+      "rank": 7,
+      "id": "nutlope/hallmark",
+      "name": "Nutlope/hallmark",
+      "url": "https://github.com/Nutlope/hallmark",
+      "description": "Enforce design tokens and accessibility standards. Made by Together AI, Hallmark combines visual themes with browser-based checks. It distinguishes non-negotiable usability failures from stylistic defaults that a deliberate design can override.",
+      "metric_value": 4475,
+      "headline": "디자인 토큰 및 접근성 표준 검증 도구",
+      "summary": "시각 테마와 브라우저 검사를 결합하여 사용성 오류와 디자인 기본값을 점검합니다.",
+      "use_case": "웹 인터페이스 구축 시 접근성 기준 준수 여부와 디자인 토큰 오류를 검사할 때 적합합니다.",
+      "readme_url": "https://github.com/Nutlope/hallmark"
+    },
+    {
+      "rank": 8,
+      "id": "alchaincyf/darwin-skill",
+      "name": "alchaincyf/darwin-skill",
+      "url": "https://github.com/alchaincyf/darwin-skill",
+      "description": "Refine skill instructions against test cases. Refine skill instructions against test cases.",
+      "metric_value": 4425,
+      "headline": "테스트 케이스 기반 스킬 지침 개선 도구",
+      "summary": "테스트 케이스와 대조하여 에이전트의 스킬 지침을 체계적으로 다듬고 최적화합니다.",
+      "use_case": "에이전트 스킬 지침을 테스트 케이스 결과에 맞춰 지속적으로 수정하고 검증할 때 유용합니다.",
+      "readme_url": "https://github.com/alchaincyf/darwin-skill"
+    },
+    {
+      "rank": 9,
+      "id": "dietrichgebert/ponytail",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Audit repository quality and track technical debt. Ponytail borrows the persona of a terse senior engineer. Its central rule is to reuse what exists and write only what is needed, without cutting safeguards.",
+      "metric_value": 4353,
+      "headline": "저장소 품질 감사 및 기술 부채 추적 도구",
+      "summary": "기존 자산을 재사용하고 불필요한 코드를 줄이는 방식으로 저장소의 품질을 감사하고 기술 부채를 추적합니다.",
+      "use_case": "안전장치를 유지하면서 필요한 코드만 작성해 프로젝트 내 기술 부채를 점검하려는 개발자에게 적합합니다.",
+      "readme_url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "rank": 10,
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "Design interfaces and generate tailored design systems. Starts with the project brief and proposes a coordinated design system, rather than styling each screen separately. The recommendations connect layout, color, typography, and interaction choices.",
+      "metric_value": 4241,
+      "headline": "맞춤형 디자인 시스템 및 인터페이스 설계 도구",
+      "summary": "프로젝트 기획을 바탕으로 레이아웃과 색상 및 타이포그래피가 조화된 디자인 시스템을 생성합니다.",
+      "use_case": "개별 화면 단위 디자인 대신 통합된 UI 규격을 신속하게 기획하고 구축해야 하는 디자이너에게 유용합니다.",
+      "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    }
+  ],
+  "gemini_model": "gemini-3.8-flash",
+  "image_layout": "reusable-skill-v1"
+}
