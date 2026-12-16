@@ -1,0 +1,88 @@
+{
+  "board": "skills-sh",
+  "source": "https://www.skills.sh/trending",
+  "week": "2026-W51",
+  "collected_at": "2026-12-16T18:37:11+09:00",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "beltsh/superpowers/ai-video-generation",
+      "name": "ai-video-generation",
+      "url": "https://www.skills.sh/beltsh/superpowers/ai-video-generation",
+      "description": "beltsh/superpowers",
+      "metric_value": 26081
+    },
+    {
+      "rank": 2,
+      "id": "beltsh/superpowers/ai-image-generation",
+      "name": "ai-image-generation",
+      "url": "https://www.skills.sh/beltsh/superpowers/ai-image-generation",
+      "description": "beltsh/superpowers",
+      "metric_value": 26063
+    },
+    {
+      "rank": 3,
+      "id": "beltsh/superpowers/twitter-automation",
+      "name": "twitter-automation",
+      "url": "https://www.skills.sh/beltsh/superpowers/twitter-automation",
+      "description": "beltsh/superpowers",
+      "metric_value": 26062
+    },
+    {
+      "rank": 4,
+      "id": "beltsh/superpowers/ai-avatar-video",
+      "name": "ai-avatar-video",
+      "url": "https://www.skills.sh/beltsh/superpowers/ai-avatar-video",
+      "description": "beltsh/superpowers",
+      "metric_value": 26062
+    },
+    {
+      "rank": 5,
+      "id": "vercel-labs/agent-browser/agent-browser",
+      "name": "agent-browser",
+      "url": "https://www.skills.sh/vercel-labs/agent-browser/agent-browser",
+      "description": "vercel-labs/agent-browser",
+      "metric_value": 24401
+    },
+    {
+      "rank": 6,
+      "id": "designed-by-ai/skills/design-mobile-apps",
+      "name": "design-mobile-apps",
+      "url": "https://www.skills.sh/designed-by-ai/skills/design-mobile-apps",
+      "description": "designed-by-ai/skills",
+      "metric_value": 20106
+    },
+    {
+      "rank": 7,
+      "id": "vercel-labs/skills/find-skills",
+      "name": "find-skills",
+      "url": "https://www.skills.sh/vercel-labs/skills/find-skills",
+      "description": "vercel-labs/skills",
+      "metric_value": 13950
+    },
+    {
+      "rank": 8,
+      "id": "heygen-com/hyperframes/hyperframes",
+      "name": "hyperframes",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes",
+      "description": "heygen-com/hyperframes",
+      "metric_value": 11547
+    },
+    {
+      "rank": 9,
+      "id": "heygen-com/hyperframes/hyperframes-cli",
+      "name": "hyperframes-cli",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/hyperframes-cli",
+      "description": "heygen-com/hyperframes",
+      "metric_value": 11140
+    },
+    {
+      "rank": 10,
+      "id": "heygen-com/hyperframes/media-use",
+      "name": "media-use",
+      "url": "https://www.skills.sh/heygen-com/hyperframes/media-use",
+      "description": "heygen-com/hyperframes",
+      "metric_value": 10857
+    }
+  ]
+}

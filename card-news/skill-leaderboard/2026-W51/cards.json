@@ -1,0 +1,131 @@
+{
+  "board": "skill-leaderboard",
+  "source": "https://www.skillleaderboard.com/",
+  "week": "2026-W51",
+  "collected_at": "2026-12-16T18:37:11+09:00",
+  "snapshot_date": "2026-12-15",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "heygen-com/hyperframes",
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Compose and render branded motion graphics videos. The repository enables the production of complex video content through capabilities such as converting Figma designs and changelogs into motion graphics, reverse-engineering existing videos into editable projects, and applying consistent camera movement laws across multi-scene compositions.",
+      "metric_value": 8205,
+      "headline": "브랜드 모션 그래픽 비디오 제작 엔진",
+      "summary": "피그마 디자인이나 변경 내역을 모션 그래픽으로 변환하고 다중 장면 전반에 카메라 움직임을 적용해 영상을 렌더링합니다.",
+      "use_case": "영상 제작자가 피그마 디자인을 기반으로 일관된 카메라 연출이 포함된 홍보 영상을 제작할 때",
+      "readme_url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "rank": 2,
+      "id": "dietrichgebert/ponytail",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Audit repository quality and track technical debt. Ponytail borrows the persona of a terse senior engineer. Its central rule is to reuse what exists and write only what is needed, without cutting safeguards.",
+      "metric_value": 6486,
+      "headline": "저장소 품질 감사 및 기술 부채 추적 도구",
+      "summary": "기존 자산을 재사용하고 불필요한 코드를 줄이는 방식으로 저장소의 품질을 감사하고 기술 부채를 추적합니다.",
+      "use_case": "안전장치를 유지하면서 필요한 코드만 작성해 프로젝트 내 기술 부채를 점검하려는 개발자에게 적합합니다.",
+      "readme_url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "rank": 3,
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Design codebases and review implementations. Matt Pocock’s everyday engineering skills. Small pieces you can adapt and combine, rather than a development process you have to adopt wholesale.",
+      "metric_value": 5110,
+      "headline": "코드베이스 설계 및 구현 검토 기술 모음",
+      "summary": "개별적으로 조합하여 적용할 수 있는 엔지니어링 실무 기법을 제공하여 코드베이스 설계와 구현 검토를 돕습니다.",
+      "use_case": "개발 프로세스 전체를 바꾸지 않고 필요한 소프트웨어 설계 단위만 골라 적용하고 싶을 때 유용합니다.",
+      "readme_url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 4,
+      "id": "cloudflare/security-audit-skill",
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "Audit codebases and APIs for vulnerabilities. The starting point for Cloudflare’s vulnerability-discovery harness. It separates finding a possible issue from having a fresh agent challenge and verify the evidence behind it.",
+      "metric_value": 4567,
+      "headline": "코드 및 API 취약점 감사 도구",
+      "summary": "코드베이스와 API의 취약점을 탐지하고 별도 검증 단계를 거쳐 증거를 교차 검증합니다.",
+      "use_case": "개발팀이 배포 전 코드베이스와 API의 잠재적 보안 취약점을 체계적으로 검사할 때",
+      "readme_url": "https://github.com/cloudflare/security-audit-skill"
+    },
+    {
+      "rank": 5,
+      "id": "tt-a1i/archify",
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Visualize system architecture and technical workflows. The tool produces explorable HTML diagrams and exports for cloud topology, API call sequences, and data pipelines, while providing capabilities to explain pull request changes through visual walkthroughs.",
+      "metric_value": 4483,
+      "headline": "시스템 아키텍처 및 워크플로 시각화 도구",
+      "summary": "클라우드 구성이나 API 호출 순서를 탐색형 HTML 다이어그램으로 생성하고 풀 리퀘스트 변경 사항을 시각적으로 설명합니다.",
+      "use_case": "개발자가 풀 리퀘스트의 변경 사항이나 데이터 파이프라인 구조를 팀원에게 알기 쉽게 공유할 때 유용합니다.",
+      "readme_url": "https://github.com/tt-a1i/archify"
+    },
+    {
+      "rank": 6,
+      "id": "misakago/langcore-live2d-studio",
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Turns a character reference sheet into an interactive Live2D avatar. The workflow separates artwork into layers, rigs the character, and adds face tracking. It also covers visual checks and packaging the studio as a static web bundle.",
+      "metric_value": 3383,
+      "headline": "인터랙티브 Live2D 아바타 제작 도구",
+      "summary": "캐릭터 설정 이미지를 레이어로 분리하고 리깅 및 얼굴 추적을 적용하여 웹 번들로 패키징합니다.",
+      "use_case": "웹 기반 콘텐츠 제작자가 캐릭터 설정화를 인터랙티브 아바타로 빠르게 변환하고자 할 때",
+      "readme_url": "https://github.com/Misakago/langcore-live2d-studio"
+    },
+    {
+      "rank": 7,
+      "id": "obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "Plan engineering work and coordinate parallel agents. An opinionated development workflow that asks for a design before writing code, then moves through planning, test-driven implementation, and review. The process is the point.",
+      "metric_value": 3322,
+      "headline": "병렬 에이전트 조율 및 엔지니어링 계획 도구",
+      "summary": "코드 작성 전 설계를 먼저 수립하고 계획, 테스트 주도 개발, 리뷰 단계를 거치도록 개발 워크플로를 관리합니다.",
+      "use_case": "복합 에이전트를 조율하며 엄격한 테스트 주도 설계 프로세스에 따라 개발을 진행하려는 팀에게 적합합니다.",
+      "readme_url": "https://github.com/obra/superpowers"
+    },
+    {
+      "rank": 8,
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "Design interfaces and generate tailored design systems. Starts with the project brief and proposes a coordinated design system, rather than styling each screen separately. The recommendations connect layout, color, typography, and interaction choices.",
+      "metric_value": 2958,
+      "headline": "맞춤형 디자인 시스템 및 인터페이스 설계 도구",
+      "summary": "프로젝트 기획을 바탕으로 레이아웃과 색상 및 타이포그래피가 조화된 디자인 시스템을 생성합니다.",
+      "use_case": "개별 화면 단위 디자인 대신 통합된 UI 규격을 신속하게 기획하고 구축해야 하는 디자이너에게 유용합니다.",
+      "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "rank": 9,
+      "id": "rindig/icm-architect",
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Organize agent workflows through structured folders and files. Uses folder structure as the agent’s architecture: numbered steps control sequence, nested folders control context, and Markdown records state. It can design a new workspace or propose a checked migration of an existing one.",
+      "metric_value": 2942,
+      "headline": "폴더 구조 기반 에이전트 워크플로 설계 도구",
+      "summary": "번호가 매겨진 단계와 마크다운 기록으로 폴더 구조를 활용해 워크플로를 관리합니다.",
+      "use_case": "에이전트 작업 공간의 실행 순서와 상태를 체계적으로 정리하고 마이그레이션할 때 씁니다.",
+      "readme_url": "https://github.com/RinDig/icm-architect"
+    },
+    {
+      "rank": 10,
+      "id": "lemomo-ai/lemo-opuscar",
+      "name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "Create films from stories using code-driven visual styles. Lemomo’s film-style library lets you choose a visual language before generating the story. Each style comes with an actual code-made demo and a guide the agent can follow.",
+      "metric_value": 2918,
+      "headline": "코드 기반 영상 스타일 적용 도구",
+      "summary": "스토리를 생성하기 전 시각 스타일을 선택하고 코드 데모와 안내서를 바탕으로 영상을 만듭니다.",
+      "use_case": "영상 기획자가 스토리에 맞춘 고유한 시각적 연출 스타일을 코드로 지정하여 제작할 때",
+      "readme_url": "https://github.com/lemomo-ai/lemo-opuscar"
+    }
+  ],
+  "gemini_model": "gemini-3.8-flash",
+  "image_layout": "reusable-skill-v1"
+}

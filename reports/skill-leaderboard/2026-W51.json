@@ -1,0 +1,89 @@
+{
+  "board": "skill-leaderboard",
+  "source": "https://www.skillleaderboard.com/",
+  "week": "2026-W51",
+  "collected_at": "2026-12-16T18:37:11+09:00",
+  "snapshot_date": "2026-12-15",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "heygen-com/hyperframes",
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Compose and render branded motion graphics videos. The repository enables the production of complex video content through capabilities such as converting Figma designs and changelogs into motion graphics, reverse-engineering existing videos into editable projects, and applying consistent camera movement laws across multi-scene compositions.",
+      "metric_value": 8205
+    },
+    {
+      "rank": 2,
+      "id": "dietrichgebert/ponytail",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Audit repository quality and track technical debt. Ponytail borrows the persona of a terse senior engineer. Its central rule is to reuse what exists and write only what is needed, without cutting safeguards.",
+      "metric_value": 6486
+    },
+    {
+      "rank": 3,
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Design codebases and review implementations. Matt Pocock’s everyday engineering skills. Small pieces you can adapt and combine, rather than a development process you have to adopt wholesale.",
+      "metric_value": 5110
+    },
+    {
+      "rank": 4,
+      "id": "cloudflare/security-audit-skill",
+      "name": "cloudflare/security-audit-skill",
+      "url": "https://github.com/cloudflare/security-audit-skill",
+      "description": "Audit codebases and APIs for vulnerabilities. The starting point for Cloudflare’s vulnerability-discovery harness. It separates finding a possible issue from having a fresh agent challenge and verify the evidence behind it.",
+      "metric_value": 4567
+    },
+    {
+      "rank": 5,
+      "id": "tt-a1i/archify",
+      "name": "tt-a1i/archify",
+      "url": "https://github.com/tt-a1i/archify",
+      "description": "Visualize system architecture and technical workflows. The tool produces explorable HTML diagrams and exports for cloud topology, API call sequences, and data pipelines, while providing capabilities to explain pull request changes through visual walkthroughs.",
+      "metric_value": 4483
+    },
+    {
+      "rank": 6,
+      "id": "misakago/langcore-live2d-studio",
+      "name": "Misakago/langcore-live2d-studio",
+      "url": "https://github.com/Misakago/langcore-live2d-studio",
+      "description": "Turns a character reference sheet into an interactive Live2D avatar. The workflow separates artwork into layers, rigs the character, and adds face tracking. It also covers visual checks and packaging the studio as a static web bundle.",
+      "metric_value": 3383
+    },
+    {
+      "rank": 7,
+      "id": "obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "Plan engineering work and coordinate parallel agents. An opinionated development workflow that asks for a design before writing code, then moves through planning, test-driven implementation, and review. The process is the point.",
+      "metric_value": 3322
+    },
+    {
+      "rank": 8,
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "Design interfaces and generate tailored design systems. Starts with the project brief and proposes a coordinated design system, rather than styling each screen separately. The recommendations connect layout, color, typography, and interaction choices.",
+      "metric_value": 2958
+    },
+    {
+      "rank": 9,
+      "id": "rindig/icm-architect",
+      "name": "RinDig/icm-architect",
+      "url": "https://github.com/RinDig/icm-architect",
+      "description": "Organize agent workflows through structured folders and files. Uses folder structure as the agent’s architecture: numbered steps control sequence, nested folders control context, and Markdown records state. It can design a new workspace or propose a checked migration of an existing one.",
+      "metric_value": 2942
+    },
+    {
+      "rank": 10,
+      "id": "lemomo-ai/lemo-opuscar",
+      "name": "lemomo-ai/lemo-opuscar",
+      "url": "https://github.com/lemomo-ai/lemo-opuscar",
+      "description": "Create films from stories using code-driven visual styles. Lemomo’s film-style library lets you choose a visual language before generating the story. Each style comes with an actual code-made demo and a guide the agent can follow.",
+      "metric_value": 2918
+    }
+  ]
+}
