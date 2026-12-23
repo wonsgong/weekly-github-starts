@@ -1,0 +1,89 @@
+{
+  "board": "skill-leaderboard",
+  "source": "https://www.skillleaderboard.com/",
+  "week": "2026-W52",
+  "collected_at": "2026-12-23T10:42:29+09:00",
+  "snapshot_date": "2026-12-22",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "leonxlnx/cinetic",
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Create cinematic product launches and update videos. Treats product videos as short films, beginning with plain-language copy before animation. A script check rejects vague slogans, then the visual workflow builds motion around the product’s actual story.",
+      "metric_value": 8005
+    },
+    {
+      "rank": 2,
+      "id": "popostai/popost",
+      "name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake videos and create editable social image posts. Create single-image posts and carousels, remake reference videos with new content, and deliver editable projects through a canvas or Studio.",
+      "metric_value": 7867
+    },
+    {
+      "rank": 3,
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Design codebases and review implementations. Matt Pocock’s everyday engineering skills. Small pieces you can adapt and combine, rather than a development process you have to adopt wholesale.",
+      "metric_value": 7505
+    },
+    {
+      "rank": 4,
+      "id": "dietrichgebert/ponytail",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Audit repository quality and track technical debt. Ponytail borrows the persona of a terse senior engineer. Its central rule is to reuse what exists and write only what is needed, without cutting safeguards.",
+      "metric_value": 4632
+    },
+    {
+      "rank": 5,
+      "id": "obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "Plan engineering work and coordinate parallel agents. An opinionated development workflow that asks for a design before writing code, then moves through planning, test-driven implementation, and review. The process is the point.",
+      "metric_value": 4058
+    },
+    {
+      "rank": 6,
+      "id": "doorlessai/explainer-video",
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Turn topics and codebases into animated explainer videos. Uses Three.js and Canvas templates to turn articles, codebases or voiceovers into animated videos, with audio mixing and automated layout checks.",
+      "metric_value": 4056
+    },
+    {
+      "rank": 7,
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "Design interfaces and generate tailored design systems. Starts with the project brief and proposes a coordinated design system, rather than styling each screen separately. The recommendations connect layout, color, typography, and interaction choices.",
+      "metric_value": 2844
+    },
+    {
+      "rank": 8,
+      "id": "leonxlnx/taste-skill",
+      "name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Build company websites with cohesive visual design. A deliberately opinionated recipe for company websites, with real photography, consistent layout rules, and browser checks. It narrows the agent’s design choices instead of leaving taste to chance.",
+      "metric_value": 2834
+    },
+    {
+      "rank": 9,
+      "id": "pbakaus/impeccable",
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "Audit UX and refine frontend design. A design vocabulary for directing your coding agent: make a component bolder, quieter, or more polished. Especially useful for improving an interface you already have.",
+      "metric_value": 2820
+    },
+    {
+      "rank": 10,
+      "id": "graphify-labs/graphify",
+      "name": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Map codebases into navigable knowledge graphs. Builds a traversable graph rather than a vector index. Code structure is parsed locally, while connections are labeled to distinguish source-extracted relationships from inferred ones.",
+      "metric_value": 2657
+    }
+  ]
+}

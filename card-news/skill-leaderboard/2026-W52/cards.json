@@ -1,0 +1,131 @@
+{
+  "board": "skill-leaderboard",
+  "source": "https://www.skillleaderboard.com/",
+  "week": "2026-W52",
+  "collected_at": "2026-12-23T10:42:29+09:00",
+  "snapshot_date": "2026-12-22",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "leonxlnx/cinetic",
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Create cinematic product launches and update videos. Treats product videos as short films, beginning with plain-language copy before animation. A script check rejects vague slogans, then the visual workflow builds motion around the product’s actual story.",
+      "metric_value": 8005,
+      "headline": "제품 출시 및 업데이트 영상 제작 도구",
+      "summary": "명확한 문구 검토를 거쳐 제품 스토리를 기반으로 영화 같은 소개 영상을 구성합니다.",
+      "use_case": "마케팅 담당자가 새로운 제품 출시나 기능 업데이트를 영화처럼 알리고 싶을 때 사용합니다.",
+      "readme_url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "rank": 2,
+      "id": "popostai/popost",
+      "name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake videos and create editable social image posts. Create single-image posts and carousels, remake reference videos with new content, and deliver editable projects through a canvas or Studio.",
+      "metric_value": 7867,
+      "headline": "소셜 이미지 및 영상 리메이크 제작 도구",
+      "summary": "단일 이미지와 카드뉴스 제작은 물론 참고 영상을 새 콘텐츠로 리메이크해 편집 가능한 형태로 제공합니다.",
+      "use_case": "SNS 운영자가 기존 영상을 재가공하거나 캔버스에서 편집 가능한 카드뉴스를 만들 때 씁니다.",
+      "readme_url": "https://github.com/PopostAI/popost"
+    },
+    {
+      "rank": 3,
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Design codebases and review implementations. Matt Pocock’s everyday engineering skills. Small pieces you can adapt and combine, rather than a development process you have to adopt wholesale.",
+      "metric_value": 7505,
+      "headline": "코드베이스 설계 및 구현 검토 기술 모음",
+      "summary": "개별적으로 조합하여 적용할 수 있는 엔지니어링 실무 기법을 제공하여 코드베이스 설계와 구현 검토를 돕습니다.",
+      "use_case": "개발 프로세스 전체를 바꾸지 않고 필요한 소프트웨어 설계 단위만 골라 적용하고 싶을 때 유용합니다.",
+      "readme_url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 4,
+      "id": "dietrichgebert/ponytail",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Audit repository quality and track technical debt. Ponytail borrows the persona of a terse senior engineer. Its central rule is to reuse what exists and write only what is needed, without cutting safeguards.",
+      "metric_value": 4632,
+      "headline": "저장소 품질 감사 및 기술 부채 추적 도구",
+      "summary": "기존 자산을 재사용하고 불필요한 코드를 줄이는 방식으로 저장소의 품질을 감사하고 기술 부채를 추적합니다.",
+      "use_case": "안전장치를 유지하면서 필요한 코드만 작성해 프로젝트 내 기술 부채를 점검하려는 개발자에게 적합합니다.",
+      "readme_url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "rank": 5,
+      "id": "obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "Plan engineering work and coordinate parallel agents. An opinionated development workflow that asks for a design before writing code, then moves through planning, test-driven implementation, and review. The process is the point.",
+      "metric_value": 4058,
+      "headline": "병렬 에이전트 조율 및 엔지니어링 계획 도구",
+      "summary": "코드 작성 전 설계를 먼저 수립하고 계획, 테스트 주도 개발, 리뷰 단계를 거치도록 개발 워크플로를 관리합니다.",
+      "use_case": "복합 에이전트를 조율하며 엄격한 테스트 주도 설계 프로세스에 따라 개발을 진행하려는 팀에게 적합합니다.",
+      "readme_url": "https://github.com/obra/superpowers"
+    },
+    {
+      "rank": 6,
+      "id": "doorlessai/explainer-video",
+      "name": "doorlessai/explainer-video",
+      "url": "https://github.com/doorlessai/explainer-video",
+      "description": "Turn topics and codebases into animated explainer videos. Uses Three.js and Canvas templates to turn articles, codebases or voiceovers into animated videos, with audio mixing and automated layout checks.",
+      "metric_value": 4056,
+      "headline": "코드 및 주제 설명 애니메이션 영상 생성기",
+      "summary": "캔버스와 Three.js 템플릿을 활용해 문서나 코드베이스, 음성을 애니메이션 영상으로 만듭니다.",
+      "use_case": "개발자가 기술 문서나 코드베이스의 구조를 애니메이션 설명 영상으로 쉽게 만들고자 할 때 활용합니다.",
+      "readme_url": "https://github.com/doorlessai/explainer-video"
+    },
+    {
+      "rank": 7,
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "Design interfaces and generate tailored design systems. Starts with the project brief and proposes a coordinated design system, rather than styling each screen separately. The recommendations connect layout, color, typography, and interaction choices.",
+      "metric_value": 2844,
+      "headline": "맞춤형 디자인 시스템 및 인터페이스 설계 도구",
+      "summary": "프로젝트 기획을 바탕으로 레이아웃과 색상 및 타이포그래피가 조화된 디자인 시스템을 생성합니다.",
+      "use_case": "개별 화면 단위 디자인 대신 통합된 UI 규격을 신속하게 기획하고 구축해야 하는 디자이너에게 유용합니다.",
+      "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "rank": 8,
+      "id": "leonxlnx/taste-skill",
+      "name": "Leonxlnx/taste-skill",
+      "url": "https://github.com/Leonxlnx/taste-skill",
+      "description": "Build company websites with cohesive visual design. A deliberately opinionated recipe for company websites, with real photography, consistent layout rules, and browser checks. It narrows the agent’s design choices instead of leaving taste to chance.",
+      "metric_value": 2834,
+      "headline": "일관된 디자인 규칙 기반 웹사이트 제작 도구",
+      "summary": "실제 사진과 엄격한 레이아웃 규칙 및 브라우저 검사를 통해 통일감 있는 기업 웹사이트를 만듭니다.",
+      "use_case": "디자이너나 기획자가 정해진 레이아웃 규칙에 맞춰 기업용 웹사이트를 일관되게 구축할 때 유용합니다.",
+      "readme_url": "https://github.com/Leonxlnx/taste-skill"
+    },
+    {
+      "rank": 9,
+      "id": "pbakaus/impeccable",
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "Audit UX and refine frontend design. A design vocabulary for directing your coding agent: make a component bolder, quieter, or more polished. Especially useful for improving an interface you already have.",
+      "metric_value": 2820,
+      "headline": "코딩 에이전트용 UX 및 디자인 지시 어휘집",
+      "summary": "기존 컴포넌트를 더 돋보이거나 차분하게 조정하도록 코딩 에이전트에게 명확한 디자인 지침을 제공합니다.",
+      "use_case": "프론트엔드 개발자가 구축된 화면 요소를 다듬기 위해 코딩 에이전트에 구체적 개선을 요청할 때",
+      "readme_url": "https://github.com/pbakaus/impeccable"
+    },
+    {
+      "rank": 10,
+      "id": "graphify-labs/graphify",
+      "name": "Graphify-Labs/graphify",
+      "url": "https://github.com/Graphify-Labs/graphify",
+      "description": "Map codebases into navigable knowledge graphs. Builds a traversable graph rather than a vector index. Code structure is parsed locally, while connections are labeled to distinguish source-extracted relationships from inferred ones.",
+      "metric_value": 2657,
+      "headline": "코드베이스 탐색용 지식 그래프 변환기",
+      "summary": "코드 구조를 로컬에서 분석하여 소스 관계와 추론 관계를 구분하는 탐색 가능한 지식 그래프를 구성합니다.",
+      "use_case": "엔지니어가 대규모 코드베이스의 구조와 모듈 간 관계를 그래프 형태로 직접 탐색하고자 할 때 적합합니다.",
+      "readme_url": "https://github.com/Graphify-Labs/graphify"
+    }
+  ],
+  "gemini_model": "gemini-3.8-flash",
+  "image_layout": "reusable-skill-v1"
+}
