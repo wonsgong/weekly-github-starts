@@ -1,0 +1,131 @@
+{
+  "board": "skill-leaderboard",
+  "source": "https://www.skillleaderboard.com/",
+  "week": "2026-W53",
+  "collected_at": "2026-12-30T11:10:35+09:00",
+  "snapshot_date": "2026-12-29",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "name": "nextlevelbuilder/ui-ux-pro-max-skill",
+      "url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill",
+      "description": "Design interfaces and generate tailored design systems. Starts with the project brief and proposes a coordinated design system, rather than styling each screen separately. The recommendations connect layout, color, typography, and interaction choices.",
+      "metric_value": 8626,
+      "headline": "맞춤형 디자인 시스템 및 인터페이스 설계 도구",
+      "summary": "프로젝트 기획을 바탕으로 레이아웃과 색상 및 타이포그래피가 조화된 디자인 시스템을 생성합니다.",
+      "use_case": "개별 화면 단위 디자인 대신 통합된 UI 규격을 신속하게 기획하고 구축해야 하는 디자이너에게 유용합니다.",
+      "readme_url": "https://github.com/nextlevelbuilder/ui-ux-pro-max-skill"
+    },
+    {
+      "rank": 2,
+      "id": "leonxlnx/cinetic",
+      "name": "Leonxlnx/cinetic",
+      "url": "https://github.com/Leonxlnx/cinetic",
+      "description": "Create cinematic product launches and update videos. Treats product videos as short films, beginning with plain-language copy before animation. A script check rejects vague slogans, then the visual workflow builds motion around the product’s actual story.",
+      "metric_value": 5669,
+      "headline": "제품 출시 및 업데이트 영상 제작 도구",
+      "summary": "명확한 문구 검토를 거쳐 제품 스토리를 기반으로 영화 같은 소개 영상을 구성합니다.",
+      "use_case": "마케팅 담당자가 새로운 제품 출시나 기능 업데이트를 영화처럼 알리고 싶을 때 사용합니다.",
+      "readme_url": "https://github.com/Leonxlnx/cinetic"
+    },
+    {
+      "rank": 3,
+      "id": "0x0funky/agent-sprite-forge",
+      "name": "0x0funky/agent-sprite-forge",
+      "url": "https://github.com/0x0funky/agent-sprite-forge",
+      "description": "Turn character images into animated game sprites. Begins with one approved character image, then derives the action set from it. Generated motion passes through deterministic tools for alignment, loops, timing, and engine-ready packaging.",
+      "metric_value": 5155,
+      "headline": "캐릭터 이미지 기반 애니메이션 스프라이트 생성 도구",
+      "summary": "단일 캐릭터 이미지로부터 동작을 추출하고 정렬과 타이밍 보정을 거쳐 게임 엔진에 맞는 스프라이트로 제작합니다.",
+      "use_case": "2D 게임 개발자가 원화 한 장으로 이동이나 공격 등 다양한 프레임 액션을 신속하게 구성할 때 적합합니다.",
+      "readme_url": "https://github.com/0x0funky/agent-sprite-forge"
+    },
+    {
+      "rank": 4,
+      "id": "mattpocock/skills",
+      "name": "mattpocock/skills",
+      "url": "https://github.com/mattpocock/skills",
+      "description": "Design codebases and review implementations. Matt Pocock’s everyday engineering skills. Small pieces you can adapt and combine, rather than a development process you have to adopt wholesale.",
+      "metric_value": 4962,
+      "headline": "코드베이스 설계 및 구현 검토 기술 모음",
+      "summary": "개별적으로 조합하여 적용할 수 있는 엔지니어링 실무 기법을 제공하여 코드베이스 설계와 구현 검토를 돕습니다.",
+      "use_case": "개발 프로세스 전체를 바꾸지 않고 필요한 소프트웨어 설계 단위만 골라 적용하고 싶을 때 유용합니다.",
+      "readme_url": "https://github.com/mattpocock/skills"
+    },
+    {
+      "rank": 5,
+      "id": "popostai/popost",
+      "name": "PopostAI/popost",
+      "url": "https://github.com/PopostAI/popost",
+      "description": "Remake videos and create editable social image posts. Create single-image posts and carousels, remake reference videos with new content, and deliver editable projects through a canvas or Studio.",
+      "metric_value": 4278,
+      "headline": "소셜 이미지 및 영상 리메이크 제작 도구",
+      "summary": "단일 이미지와 카드뉴스 제작은 물론 참고 영상을 새 콘텐츠로 리메이크해 편집 가능한 형태로 제공합니다.",
+      "use_case": "SNS 운영자가 기존 영상을 재가공하거나 캔버스에서 편집 가능한 카드뉴스를 만들 때 씁니다.",
+      "readme_url": "https://github.com/PopostAI/popost"
+    },
+    {
+      "rank": 6,
+      "id": "heygen-com/hyperframes",
+      "name": "heygen-com/hyperframes",
+      "url": "https://github.com/heygen-com/hyperframes",
+      "description": "Compose and render branded motion graphics videos. The repository enables the production of complex video content through capabilities such as converting Figma designs and changelogs into motion graphics, reverse-engineering existing videos into editable projects, and applying consistent camera movement laws across multi-scene compositions.",
+      "metric_value": 4033,
+      "headline": "브랜드 모션 그래픽 비디오 제작 엔진",
+      "summary": "피그마 디자인이나 변경 내역을 모션 그래픽으로 변환하고 다중 장면 전반에 카메라 움직임을 적용해 영상을 렌더링합니다.",
+      "use_case": "영상 제작자가 피그마 디자인을 기반으로 일관된 카메라 연출이 포함된 홍보 영상을 제작할 때",
+      "readme_url": "https://github.com/heygen-com/hyperframes"
+    },
+    {
+      "rank": 7,
+      "id": "google-gemini/demolab",
+      "name": "google-gemini/demolab",
+      "url": "https://github.com/google-gemini/demolab",
+      "description": "Research complex topics and build tailored websites. The collection covers parallel research and report synthesis, website and web app design, and layered parallax sites with visual verification.",
+      "metric_value": 3492,
+      "headline": "주제 조사 및 맞춤형 웹사이트 제작 도구 모음",
+      "summary": "복잡한 주제를 병렬 조사해 보고서를 종합하고 시각적 검증을 포함한 맞춤형 웹사이트와 웹 애플리케이션을 구축합니다.",
+      "use_case": "자료 조사 결과를 바탕으로 패럴랙스 효과나 시각 검증이 적용된 맞춤형 웹 페이지를 기획하고 제작할 때 유용합니다.",
+      "readme_url": "https://github.com/google-gemini/demolab"
+    },
+    {
+      "rank": 8,
+      "id": "dietrichgebert/ponytail",
+      "name": "DietrichGebert/ponytail",
+      "url": "https://github.com/DietrichGebert/ponytail",
+      "description": "Audit repository quality and track technical debt. Ponytail borrows the persona of a terse senior engineer. Its central rule is to reuse what exists and write only what is needed, without cutting safeguards.",
+      "metric_value": 3473,
+      "headline": "저장소 품질 감사 및 기술 부채 추적 도구",
+      "summary": "기존 자산을 재사용하고 불필요한 코드를 줄이는 방식으로 저장소의 품질을 감사하고 기술 부채를 추적합니다.",
+      "use_case": "안전장치를 유지하면서 필요한 코드만 작성해 프로젝트 내 기술 부채를 점검하려는 개발자에게 적합합니다.",
+      "readme_url": "https://github.com/DietrichGebert/ponytail"
+    },
+    {
+      "rank": 9,
+      "id": "obra/superpowers",
+      "name": "obra/superpowers",
+      "url": "https://github.com/obra/superpowers",
+      "description": "Plan engineering work and coordinate parallel agents. An opinionated development workflow that asks for a design before writing code, then moves through planning, test-driven implementation, and review. The process is the point.",
+      "metric_value": 3220,
+      "headline": "병렬 에이전트 조율 및 엔지니어링 계획 도구",
+      "summary": "코드 작성 전 설계를 먼저 수립하고 계획, 테스트 주도 개발, 리뷰 단계를 거치도록 개발 워크플로를 관리합니다.",
+      "use_case": "복합 에이전트를 조율하며 엄격한 테스트 주도 설계 프로세스에 따라 개발을 진행하려는 팀에게 적합합니다.",
+      "readme_url": "https://github.com/obra/superpowers"
+    },
+    {
+      "rank": 10,
+      "id": "pbakaus/impeccable",
+      "name": "pbakaus/impeccable",
+      "url": "https://github.com/pbakaus/impeccable",
+      "description": "Audit UX and refine frontend design. A design vocabulary for directing your coding agent: make a component bolder, quieter, or more polished. Especially useful for improving an interface you already have.",
+      "metric_value": 2968,
+      "headline": "코딩 에이전트용 UX 및 디자인 지시 어휘집",
+      "summary": "기존 컴포넌트를 더 돋보이거나 차분하게 조정하도록 코딩 에이전트에게 명확한 디자인 지침을 제공합니다.",
+      "use_case": "프론트엔드 개발자가 구축된 화면 요소를 다듬기 위해 코딩 에이전트에 구체적 개선을 요청할 때",
+      "readme_url": "https://github.com/pbakaus/impeccable"
+    }
+  ],
+  "gemini_model": "gemini-3.8-flash",
+  "image_layout": "reusable-skill-v1"
+}

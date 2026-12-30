@@ -1,0 +1,88 @@
+{
+  "board": "huggingface-models",
+  "week": "2026-W53",
+  "collected_at": "2026-12-30T11:10:36+09:00",
+  "source": "https://huggingface.co/models?sort=trending",
+  "repositories": [
+    {
+      "rank": 1,
+      "id": "TelegramMessenger/TinyASR",
+      "name": "TelegramMessenger/TinyASR",
+      "url": "https://huggingface.co/TelegramMessenger/TinyASR",
+      "description": "automatic-speech-recognition",
+      "metric_value": 1609
+    },
+    {
+      "rank": 2,
+      "id": "zai-org/GLM-5.4",
+      "name": "zai-org/GLM-5.4",
+      "url": "https://huggingface.co/zai-org/GLM-5.4",
+      "description": "text-generation",
+      "metric_value": 1019
+    },
+    {
+      "rank": 3,
+      "id": "FermionResearch/Neutrino-2",
+      "name": "FermionResearch/Neutrino-2",
+      "url": "https://huggingface.co/FermionResearch/Neutrino-2",
+      "description": "text-generation",
+      "metric_value": 648
+    },
+    {
+      "rank": 4,
+      "id": "meta-models/Muse-Glimmer-1.5-30B",
+      "name": "meta-models/Muse-Glimmer-1.5-30B",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B",
+      "description": "image-text-to-text",
+      "metric_value": 596
+    },
+    {
+      "rank": 5,
+      "id": "Qwen/Qwen4-35B-A3B",
+      "name": "Qwen/Qwen4-35B-A3B",
+      "url": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+      "description": "image-text-to-text",
+      "metric_value": 565
+    },
+    {
+      "rank": 6,
+      "id": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "name": "mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "url": "https://huggingface.co/mistralai/NemoChonk-Nano-95B-A7B-Preview",
+      "description": "image-text-to-text",
+      "metric_value": 507
+    },
+    {
+      "rank": 7,
+      "id": "neuphonic/neutts-mini-1",
+      "name": "neuphonic/neutts-mini-1",
+      "url": "https://huggingface.co/neuphonic/neutts-mini-1",
+      "description": "text-to-speech",
+      "metric_value": 440
+    },
+    {
+      "rank": 8,
+      "id": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "name": "deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "url": "https://huggingface.co/deepseek-ai/DeepSeek-V4.1-Flash-1214",
+      "description": "image-text-to-text",
+      "metric_value": 432
+    },
+    {
+      "rank": 9,
+      "id": "tencent/Hy4.1-flash",
+      "name": "tencent/Hy4.1-flash",
+      "url": "https://huggingface.co/tencent/Hy4.1-flash",
+      "description": "image-text-to-text",
+      "metric_value": 427
+    },
+    {
+      "rank": 10,
+      "id": "sand-ai/MAGI-2",
+      "name": "sand-ai/MAGI-2",
+      "url": "https://huggingface.co/sand-ai/MAGI-2",
+      "description": "text-to-video",
+      "metric_value": 423
+    }
+  ]
+}
